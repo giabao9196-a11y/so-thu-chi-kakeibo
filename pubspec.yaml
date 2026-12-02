@@ -1,7 +1,7 @@
 name: kakeibo_money_note
 description: "Sổ Thu Chi Kakeibo - Ứng dụng quản lý chi tiêu phong cách Nhật Bản tối giản."
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: '>=3.2.0 <4.0.0'
@@ -31,10 +31,8 @@ msix_config:
   publisher_display_name: giabaonguyen
   identity_name: giabaonguyen.SThuChiKakeibo
   publisher: CN=7ABB0CBD-E422-4D15-877D-95644C0E9E8A
-  msix_version: 1.0.0.0
+  msix_version: 1.0.1.0
+  logo_path: app_icon.png
+  tile_background_color: '#E65100'
   capabilities: internetClient
   languages: vi-vn, en-us
-  store: false
-
-flutter:
-  uses-material-design: true
